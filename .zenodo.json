@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20519: Suboxone, Opioid Overdose Mortality Reduction, and Low-Barrier MOUD Access",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20519: Suboxone History, Controversy, and Open Questions (Sivils et al., Front. Psychiatry 2022)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "opioid-use-disorder",
+    "harm-reduction",
+    "addiction-medicine",
+    "hlth-20519"
+  ]
+}
