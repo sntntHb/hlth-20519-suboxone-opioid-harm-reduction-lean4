@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20519: Suboxone, Opioid Overdose Mortality Reduction, and Low-Barrier MOUD Access",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20519: Suboxone History, Controversy, and Open Questions (Sivils et al., Front. Psychiatry 2022)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20519: Suboxone, Opioid Overdose Mortality Reduction, and Low-Barrier MOUD Access",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20519</strong> (Tyler J. Sivils, Hannah M. Lyell, Kevin Wang, and Jaime A. Chu, <em>Suboxone: History, controversy, and open questions</em>, <em>Frontiers in Psychiatry</em>, 2022, DOI: 10.3389/fpsyt.2022.1046648), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Suboxone, Opioid Overdose Mortality Reduction, and Low-Barrier MOUD Access</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>buprenorphine_overdose_mortality_reduction</code> shows that for baseline burden <code>M &gt; 0</code> and efficacy <code>e &gt; 0</code>, raising coverage from <code>c0</code> to <code>c1</code> (<code>c0 &lt; c1</code>) cuts residual burden <code>M(1 − e·c0)</code> by exactly <code>M·e·(c1 − c0) &gt; 0</code>; (2) <code>low_barrier_moud_retention_gain</code> shows that for cohort scale <code>N &gt; 0</code>, raising the rate from <code>r0</code> to <code>r1</code> (<code>r0 &lt; r1</code>) yields an exact gain of <code>N(r1 − r0) &gt; 0</code>; (3) <code>harm_reduction_treatment_affordability_reach</code> (harm reduction treatment affordability reach) establishes <code>B / p1 − B / p0 = (B · (p0 − p1)) / (p0 · p1) ∧ B / p0 &lt; B / p1</code>; (4) <code>opioid_epidemic_county_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · g0 i) &lt; finSum (fun i =&gt; N i · g1 i)</code>). A concrete exact-rational witness <code>suboxone_harm_reduction_witness</code> over <code>RatQ</code> verifies <code>B = 5000, p0 = 200, p1 = 50</code> satisfying <code>B / p1 − B / p0 = 75 ∧ B / p0 &lt; B / p1</code>.</p><p>All proofs are machine-checked in <code>SuboxoneOpioidHarmReductionResolution.lean</code> (1,175 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20519-suboxone-opioid-harm-reduction-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "harm-reduction",
     "addiction-medicine",
     "hlth-20519"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3389/fpsyt.2022.1046648",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
